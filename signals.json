@@ -30,7 +30,7 @@
         "entry_price": 2625.1,
         "target": 2756.36,
         "stop_loss": 2546.35,
-        "verdict": "BUY",
+        "verdict": "CLOSED (LOSS)",
         "reason": "Clean Algorithmic Setup",
         "shape": [
             -0.028315045113618858,
@@ -180,7 +180,7 @@
         "entry_price": 308.25,
         "target": 323.66,
         "stop_loss": 299.0,
-        "verdict": "BUY",
+        "verdict": "CLOSED (LOSS)",
         "reason": "Clean Algorithmic Setup",
         "shape": [
             -1.5338648937404424,
@@ -280,7 +280,7 @@
         "entry_price": 1433.6,
         "target": 1505.28,
         "stop_loss": 1390.59,
-        "verdict": "BUY",
+        "verdict": "CLOSED (LOSS)",
         "reason": "Clean Algorithmic Setup",
         "shape": [
             0.2012840001521221,
@@ -530,7 +530,7 @@
         "entry_price": 12606.0,
         "target": 13236.3,
         "stop_loss": 12227.82,
-        "verdict": "BUY",
+        "verdict": "CLOSED (LOSS)",
         "reason": "Clean Algorithmic Setup",
         "shape": [
             -0.7306468509274027,
@@ -955,7 +955,7 @@
         "entry_price": 3153.6,
         "target": 3311.28,
         "stop_loss": 3058.99,
-        "verdict": "BUY",
+        "verdict": "CLOSED (LOSS)",
         "reason": "Clean Algorithmic Setup",
         "shape": [
             0.7159877158498321,
@@ -1055,7 +1055,7 @@
         "entry_price": 961.05,
         "target": 1009.1,
         "stop_loss": 932.22,
-        "verdict": "BUY",
+        "verdict": "CLOSED (LOSS)",
         "reason": "Clean Algorithmic Setup",
         "shape": [
             -1.5211602899974528,
@@ -1105,7 +1105,7 @@
         "entry_price": 5007.6,
         "target": 5257.98,
         "stop_loss": 4857.37,
-        "verdict": "BUY",
+        "verdict": "CLOSED (LOSS)",
         "reason": "Clean Algorithmic Setup",
         "shape": [
             -0.44798665501952717,
@@ -1130,7 +1130,7 @@
         "entry_price": 924.45,
         "target": 970.67,
         "stop_loss": 896.72,
-        "verdict": "BUY",
+        "verdict": "CLOSED (LOSS)",
         "reason": "Clean Algorithmic Setup",
         "shape": [
             -0.06451396927030675,
