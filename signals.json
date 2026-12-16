@@ -155,7 +155,7 @@
         "entry_price": 1189.2,
         "target": 1248.66,
         "stop_loss": 1153.52,
-        "verdict": "BUY",
+        "verdict": "CLOSED (LOSS)",
         "reason": "Clean Algorithmic Setup",
         "shape": [
             -1.6906346962260776,
@@ -280,7 +280,7 @@
         "entry_price": 1521.0,
         "target": 1597.05,
         "stop_loss": 1475.37,
-        "verdict": "BUY",
+        "verdict": "CLOSED (LOSS)",
         "reason": "Clean Algorithmic Setup",
         "shape": [
             -1.341052769237056,
